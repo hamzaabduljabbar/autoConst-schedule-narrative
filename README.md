@@ -82,4 +82,4 @@ schedule-setting changes are not reported yet.
 ## Tests
 `py tests/regression.py` (90 checks). The real P6 pair is not bundled (Oracle sample data); fixtures are.
 
-Built by [Hamza Jabbar](https://hamzajabbar.online) - AutoConst. License: AutoConst Source Available.
+Built by [Hamza Jabbar](https://thehamzajabbar.com) - AutoConst. License: AutoConst Source Available.
